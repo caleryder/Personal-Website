@@ -76,7 +76,7 @@ body.pg-anim .body-copy,body.pg-anim .principles-list{opacity:1!important;transi
 /* colour palette (modelled on a corner palette button with a fan of swatches) */
 .pg-panel{right:auto;left:16px}
 .pg-pal{position:fixed;left:0;top:0;width:0;height:0;z-index:99980}
-.pg-pal-icon{display:inline-flex;align-items:center;justify-content:center;box-sizing:content-box;width:16px;min-width:16px;padding:0;background:none;border:0;cursor:pointer}
+.pg-pal-icon{display:inline-flex;align-items:center;justify-content:center;box-sizing:content-box;width:18px;min-width:18px;padding:0;background:none;border:0;cursor:pointer}
 .pg-pal-icon[hidden]{display:none}
 .pg-pal-icon svg{width:16px;height:16px;display:block}
 .pg-pal-icon:focus-visible{outline:2px solid currentColor;outline-offset:4px}
@@ -255,9 +255,9 @@ html[data-palette][data-palette][data-palette] body:not(:has(#content .home-bio)
 /* mobile: palette icon in the header, with the same palette rules */
 @media (max-width:639px){
 .pal{position:fixed;left:0;top:0;width:0;height:0;z-index:99980}
-.pal-icon{display:inline-flex;align-items:center;justify-content:center;box-sizing:content-box;width:16px;min-width:16px;padding:0;background:none;border:0;cursor:pointer}
+.pal-icon{display:inline-flex;align-items:center;justify-content:center;box-sizing:content-box;width:18px;min-width:18px;padding:0;background:none;border:0;cursor:pointer}
 .pal-icon[hidden]{display:none}
-.pal-icon svg{width:auto;height:14px;display:block}
+.pal-icon svg{width:18px;height:18px;display:block}
 .pal-icon:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 .pal-sw{all:unset;box-sizing:border-box;position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;cursor:pointer!important;
   background:var(--c);box-shadow:none;

@@ -204,10 +204,8 @@
       color:#E8E8E8 !important;
     }
   }
-  .theme-toggle svg{height:14px !important; width:auto; display:block;}
-  .mail-icon-btn svg{height:13px !important;}
-  .resume-icon-btn svg{height:17px !important;}
-  .linkedin-box svg{height:13px !important;}
+  .theme-toggle svg{height:18px !important; width:18px !important; display:block;}
+  .mail-icon-btn svg,.resume-icon-btn svg,.linkedin-box svg{height:18px !important; width:18px !important;}
   .linkedin-box{
     display:flex;
     align-items:center;
@@ -1510,8 +1508,8 @@
 /* Fixed-width theme button so the moon/sun swap never moves its neighbors. */
 .theme-icon{
   box-sizing:content-box;
-  width:12px;
-  min-width:12px;
+  width:18px;
+  min-width:18px;
   margin-right:-2px;
   display:inline-flex;
   align-items:center;
@@ -1662,9 +1660,9 @@
 /* ---------- colour palette ---------- */
 @media (min-width:640px){
 .pal{position:fixed;left:0;top:0;width:0;height:0;z-index:99980}
-.pal-icon{display:inline-flex;align-items:center;justify-content:center;box-sizing:content-box;width:16px;min-width:16px;padding:0;background:none;border:0;cursor:pointer}
+.pal-icon{display:inline-flex;align-items:center;justify-content:center;box-sizing:content-box;width:18px;min-width:18px;padding:0;background:none;border:0;cursor:pointer}
 .pal-icon[hidden]{display:none}
-.pal-icon svg{width:auto;height:14px;display:block}
+.pal-icon svg{width:18px;height:18px;display:block}
 .pal-icon:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 .pal-sw{all:unset;box-sizing:border-box;position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;cursor:pointer!important;
   background:var(--c);box-shadow:none;
