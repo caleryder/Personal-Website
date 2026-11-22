@@ -39,7 +39,8 @@ function toggleTheme(){
 }
 
 /* ---------- language toggle ---------- */
-let LANG = safeStorageGet('lang') || 'en';
+/* language toggle retired: the site is English only (Spanish copy stays in the markup) */
+let LANG = 'en';
 function t(en, es){ return LANG === 'es' ? es : en; }
 
 function applyLangToDOM(){
@@ -677,7 +678,7 @@ var ANG=[160,125,90,55], R=66, palKey='orig', selfChange=false;
 var pal=mk('div','pal'); pal.id='pal';
 var pbtn=mk('button','theme-toggle pal-icon'); pbtn.type='button'; pbtn.setAttribute('aria-label','Colour palette'); pbtn.setAttribute('aria-expanded','false');
 pbtn.innerHTML='<svg viewBox="0.8 0.8 14.4 13" fill="none" aria-hidden="true"><path d="M8 1.3C4.3 1.3 1.3 4.1 1.3 7.6c0 3.3 2.7 5.7 5.7 5.7.8 0 1.3-.5 1.3-1.2 0-.3-.1-.6-.3-.9-.2-.3-.3-.5-.3-.9 0-.7.5-1.2 1.2-1.2h1.5c1.9 0 3.3-1.5 3.3-3.3 0-2.7-2.9-4.5-6.7-4.5z" stroke="currentColor" stroke-width="0.93"/><circle cx="4.05" cy="6.3" r=".9" fill="currentColor"/><circle cx="5.92" cy="4.29" r=".9" fill="currentColor"/><circle cx="8.46" cy="3.92" r=".9" fill="currentColor"/><circle cx="10.9" cy="5.05" r=".9" fill="currentColor"/></svg>';
-var tb=document.querySelector('.theme-toggle.theme-icon'); if(tb) tb.parentNode.insertBefore(pbtn,tb);
+var tb=document.querySelector('.theme-toggle.theme-icon'); if(tb) tb.parentNode.insertBefore(pbtn,tb.nextSibling);
 var swb={};
 PALS.forEach(function(p,i){
   var b=mk('button','pal-sw'); b.type='button'; b.style.setProperty('--c',p.c); b.style.setProperty('--i',String(PALS.length-1-i));

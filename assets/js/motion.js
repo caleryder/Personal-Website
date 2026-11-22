@@ -366,12 +366,7 @@ function buildMenu(){
   items.push(h);
   items.push(about?mItem({text:'ME',label:L.cale,active:true,close:true,fn:function(){window.scrollTo(0,0);}}):mItem({text:'ME',label:L.cale,href:'/about/'}));
   var liA=q1('.linkedin-box'), reA=q1('.resume-icon-btn'); var reH=reA?reA.getAttribute('href'):''; if(reH.charAt(0)==='/') reH='https://calethompson.com'+reH; if(reA) reA.href=reH;
-  items.push(mItem({href:liA?liA.href:'https://www.linkedin.com/in/cale~thompson/',blank:true,icon:ic('.linkedin-box'),label:'LinkedIn',close:true}));
-  items.push(mItem({icon:ic('.mail-icon-btn'),label:L.mail,fn:function(a){var b=q1('.mail-icon-btn'); if(b) b.click(); var cp=es?'COPIADO':'COPIED';
-    a.classList.add('is-copied'); var sl=a.querySelector('.pg-mslot'), lb=a.querySelector('.pg-mlab');
-    if(HM.mode==='words'){ if(lb) lb.textContent=es?'Correo copiado':'Email copied'; } else { sl.className='pg-mslot is-text'; sl.textContent=cp; }
-    setTimeout(function(){ setOpen(false); },1400); }}));
-  items.push(mItem({href:reH,blank:true,icon:ic('.resume-icon-btn'),label:L.res,close:true}));
+  items.push(mItem({icon:themeBtn?themeBtn.innerHTML:'',label:dark?L.light:L.dark,fn:function(){if(themeBtn) themeBtn.click();},close:true}));
   var pb=q1('.pal-icon');
   var pitem=mItem({icon:pb?pb.innerHTML:'',label:L.pal,fn:function(a){var o=!menu.classList.contains('sw-open'); menu.dataset.sw=o?'1':'0'; menu.classList.toggle('sw-open',o);}});
   var noPal=false;
@@ -385,9 +380,12 @@ function buildMenu(){
     sw.appendChild(d);
   });
   if(!noPal) items.push(sw);
-  items.push(mItem({icon:themeBtn?themeBtn.innerHTML:'',label:dark?L.light:L.dark,fn:function(){if(themeBtn) themeBtn.click();},close:true}));
-  var lb=q1('.lang-toggle');
-  items.push(mItem({text:lb?lb.textContent:'ENG',label:L.lang,fn:function(){if(lb) lb.click();},close:true}));
+  items.push(mItem({icon:ic('.mail-icon-btn'),label:L.mail,fn:function(a){var b=q1('.mail-icon-btn'); if(b) b.click(); var cp=es?'COPIADO':'COPIED';
+    a.classList.add('is-copied'); var sl=a.querySelector('.pg-mslot'), lb=a.querySelector('.pg-mlab');
+    if(HM.mode==='words'){ if(lb) lb.textContent=es?'Correo copiado':'Email copied'; } else { sl.className='pg-mslot is-text'; sl.textContent=cp; }
+    setTimeout(function(){ setOpen(false); },1400); }}));
+  items.push(mItem({href:reH,blank:true,icon:ic('.resume-icon-btn'),label:L.res,close:true}));
+  items.push(mItem({href:liA?liA.href:'https://www.linkedin.com/in/cale~thompson/',blank:true,icon:ic('.linkedin-box'),label:'LinkedIn',close:true}));
   items.forEach(function(i){menu.appendChild(i);});
   menu.classList.toggle('sw-open',menu.dataset.sw==='1');
 }
